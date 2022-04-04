@@ -30,7 +30,7 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/JesseMwansa/ConsoleApps15/blob/ef7ae1143df1f902a305a5855f7989d374e2aa37/ConsoleAppProject/App04/Untitled.png)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
