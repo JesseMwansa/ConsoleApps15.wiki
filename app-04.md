@@ -37,9 +37,9 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The application cannot be accessed via the web.
+2. User is not able to save photos.
+3. User is not able to remove a specific post.
+4. It would be better if the user could view who liked their post.
+5. A good extension would be to allow the user to directly send a message to the author.
 
