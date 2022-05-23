@@ -39,6 +39,7 @@ The application should:
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 
 ## Use Case Descriptions (20 Marks)
+[Use Case Descriptions](https://github.com/JesseMwansa/ConsoleApps15/commit/e91391e0aef194dda1c46ed152e40cfc087b6123#diff-4da6ab1f09b51865946f80f4057d075f302a666707e74be95774b505fb17237a)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
 [Game Class Diagram](https://github.com/JesseMwansa/ConsoleApps15/commit/1b31d799991c371df873dbf0bc2917d1786e32ea#diff-58a32593f319fadeff7f0311623f9caf752f8756444241c8c2bff3ea96b91906)
