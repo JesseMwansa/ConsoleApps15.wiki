@@ -35,7 +35,7 @@ The application should:
 10. Two Human Player Version 
       
 ## Game Use Case Diagram (20 Marks)
-![Game Use Case Diagram](ConsoleAppProject/App06/Untitled (1).png)
+![Game Use Case Diagram](https://github.com/JesseMwansa/ConsoleApps15/commit/1b31d799991c371df873dbf0bc2917d1786e32ea#diff-bebc39c3b52b2a7b90f836e73c5fc7b400f5b553ad5248a96b671642d8601e2d)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
