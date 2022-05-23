@@ -46,10 +46,7 @@ The application should:
 ## Game Testing
 ### Screen Shots (20 Marks)
 [(ConsoleAppProject/App06/gametesting.png)](https://github.com/JesseMwansa/ConsoleApps15/commit/1b31d799991c371df873dbf0bc2917d1786e32ea#diff-f5cf3e548fddbf2f1d6c0aae0b16798dee461347e3054e87d7da1a8fe3e82bbc)
-(ConsoleAppProject/App06/gametesting1.png)
-(ConsoleAppProject/App06/gametesting2.png)
-(ConsoleAppProject/App06/gametesting3.png)
-(ConsoleAppProject/App06/gametesting4.png)
+
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
